@@ -1,0 +1,31 @@
+# Core
+google-generativeai
+python-dotenv
+numpy
+pydantic
+pydantic-settings
+typing-extensions
+
+# LangChain Core + Ecosystem
+langchain
+langchain-community
+langchain-text-splitters
+langsmith
+
+# Embeddings
+sentence-transformers
+langchain-huggingface
+
+# Vector Store
+chromadb
+
+# Backend
+fastapi
+uvicorn
+
+# Frontend (UI)
+streamlit
+
+# Evaluation
+rouge-score
+scikit-learn
